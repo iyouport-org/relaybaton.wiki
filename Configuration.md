@@ -1,4 +1,6 @@
-## Example
+# Example
+
+## Client
 
 ```toml
 [client]
@@ -10,6 +12,21 @@ username = "username"
 password = "password"
 proxy_all = true
 
+[dns]
+type = "doh"
+server = "cloudflare-dns.com"
+addr = "1.1.1.1"
+
+[log]
+file = "./log.xml"
+level = "trace"
+
+```
+
+## Server
+
+
+```toml
 [server]
 port = 80
 admin_password = "password"
@@ -33,7 +50,7 @@ level = "trace"
 
 ```
 
-## Description of the fields
+# Description of the fields
 
 |         Field         | TOML Type |                      Go Type                      |             Description             |
 | :-------------------: | :-------: | :-----------------------------------------------: | :---------------------------------: |
@@ -57,3 +74,13 @@ level = "trace"
 |       dns.addr        |  String   |                     net.Addr                      |    IP address of the DNS server     |
 |       log.file        |  String   |                      os.File                      |        filename of log file         |
 |       log.level       |  String   |      github.com/sirupsen/logrus logrus.Level      |     minimum log level to write      |
+
+## Client
+
+## Server
+
+## DB
+
+## DNS
+
+## Log
